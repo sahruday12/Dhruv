@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+.idea/
+.DS_Store
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# server
+.env
+server/.venv/
+server/*.sqlite3*
+**/__pycache__/
+.pytest_cache/
+# local only: downloaded tools, old source copies, signing keys
+tools/
+backups/
+*.jks
+*.keystore
+.vscode/

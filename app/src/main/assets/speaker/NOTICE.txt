@@ -1,0 +1,6 @@
+campplus_voxceleb.onnx = wespeaker_en_voxceleb_CAM++.onnx from
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models
+(SHA-256 00eddc01af58afef93d870df1138e41711619b4b7c1c505b48106ee003daa833).
+CAM++ speaker embedding model trained by the WeSpeaker project (https://github.com/wenet-e2e/wespeaker)
+on VoxCeleb. Check WeSpeaker's model license before distributing builds beyond personal use.
+Runtime: sherpa-onnx 2.0.4 (Apache-2.0), libs/sherpa-onnx-2.0.4.aar.

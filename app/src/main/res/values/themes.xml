@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Dhruv" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dhruv_night</item>
+        <item name="colorPrimaryDark">@color/dhruv_night</item>
+        <item name="colorAccent">@color/dhruv_gold</item>
+    </style>
+</resources>

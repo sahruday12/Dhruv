@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dhruv</string>
+    <string name="shortcut_new_short">Hey Dhruv</string>
+    <string name="shortcut_new_long">Hey Dhruv: talk to Dhruv</string>
+    <string name="live_location_service_label">Dhruv live location</string>
+    <string name="live_location_service_description">When you ask Dhruv to share your live location, it opens that screen in WhatsApp for you. You pick how long and press send. It works only in WhatsApp, only when you ask, and keeps nothing it sees.</string>
+</resources>
